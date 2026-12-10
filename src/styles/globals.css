@@ -96,3 +96,14 @@ a {
     color: hsl(var(--foreground));
   }
 }
+
+/* Tailwind v4 defaults border-color to currentColor; restore the v3 light-grey default. */
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: hsl(var(--border));
+  }
+}
