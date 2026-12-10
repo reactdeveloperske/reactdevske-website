@@ -18,6 +18,7 @@
     "validate"
   ],
   "dependencies": {
+    "@emotion/react": "11.14.0",
     "@headlessui/react": "2.2.10",
     "@radix-ui/react-slot": "1.5.3",
     "@types/react-google-recaptcha": "2.1.9",
@@ -27,6 +28,7 @@
     "lucide-react": "1.89.0",
     "next": "16.5.1",
     "react": "19.3.1",
+    "react-awesome-reveal": "4.3.1",
     "react-dom": "19.3.1",
     "react-google-recaptcha": "3.1.0",
     "react-icons": "5.7.0",
