@@ -23,7 +23,7 @@ export default function Navbar() {
     <header>
       <nav
         data-state={menuState ? 'active' : undefined}
-        className="fixed z-20 w-full border-b border-dashed bg-white backdrop-blur md:relative dark:bg-zinc-950/50 lg:dark:bg-transparent"
+        className="relative z-20 w-full border-b border-zinc-200 bg-white"
       >
         <div className="m-auto max-w-5xl px-6">
           <div className="flex flex-wrap items-center justify-between gap-6 py-3 lg:gap-0 lg:py-4">
@@ -55,7 +55,7 @@ export default function Navbar() {
             <div
               className={`bg-background ${
                 menuState ? 'block' : 'hidden'
-              } lg:flex mb-6 w-full flex-wrap items-center justify-end space-y-8 rounded-3xl border p-6 shadow-2xl shadow-zinc-300/20 md:flex-nowrap lg:m-0 lg:w-fit lg:gap-6 lg:space-y-0 lg:border-transparent lg:bg-transparent lg:p-0 lg:shadow-none dark:shadow-none dark:lg:bg-transparent`}
+              } lg:flex mb-6 w-full flex-wrap items-center justify-end space-y-8 rounded-3xl border p-6 shadow-2xl shadow-zinc-300/20 md:flex-nowrap lg:m-0 lg:w-fit lg:gap-6 lg:space-y-0 lg:border-transparent lg:bg-transparent lg:p-0 lg:shadow-none`}
             >
               <div className="lg:pr-4">
                 <ul className="space-y-6 text-base lg:flex lg:gap-8 lg:space-y-0 lg:text-sm">
@@ -76,7 +76,7 @@ export default function Navbar() {
                 <Button
                   asChild
                   size="sm"
-                  className="bg-blue-600 text-white hover:bg-blue-700 dark:bg-blue-500 dark:hover:bg-blue-600 px-4 py-2 rounded-md inline-flex justify-center"
+                  className="bg-blue-600 text-white hover:bg-blue-700 px-4 py-2 rounded-md inline-flex justify-center"
                 >
                   <a
                     href="https://bit.ly/joinreactdevske"

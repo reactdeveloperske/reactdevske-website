@@ -27,8 +27,6 @@ export default function Home() {
         <Navbar />
       </div>
       <main className="">
-        <Navbar />
-
         <HeroHeader />
         <div className="flex flex-col py-12 bg-[#030e30] text-white">
           <AboutUs />
